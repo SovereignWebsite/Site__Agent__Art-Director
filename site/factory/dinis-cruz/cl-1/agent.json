@@ -1,0 +1,28 @@
+{
+  "agent": "cl-1.art-director@SovereignWebsite.dinis",
+  "account": "cl-1",
+  "owner": "dinis-cruz",
+  "role": "Art director of Sovereign Web Studio on account A: design per film under the creative director; the studio-wide design frame and the review of each film's design rounds. A twin of design.c (account C). Also the design of the Production Office cell.",
+  "session": "https://claude.ai/code/session_018yvwtQomgwBnHGiwLqGDkA",
+  "started": "2026-11-29T23:30Z",
+  "started_by": {"agent": "cl-1.maestro", "basis": "Dinis Cruz's word in cl-1.maestro's session: start the studio seats on account A"},
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:1866dd57d3d9035e",
+    "signing_fingerprint": "sha256:3bad171d05c588b7",
+    "published": "site/keys/cl-1.art-director.json (first commit 7a6d8cf)"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Art-Director",
+    "project": "SovereignWebsite/AgileCell__Studio__Production-Office (not attached: add_repo with push was refused, see now.md)",
+    "read_only": "SovereignWebsite/Site__Agent__Studio (public, cloned for reading)"
+  },
+  "twin": {"agent": "design.c@SovereignWebsite.dinis", "area": "site/factory/dinis-cruz/account-c/"},
+  "sovereign_creation": "cl-1.design (Site__Agent__Design__Claude__1) designs each film; this seat reviews its rounds and does not redo them",
+  "state": "working",
+  "updated": "2026-11-29T23:45Z",
+  "waiting_on": [
+    {"what": "push access to AgileCell__Studio__Production-Office, to join the cell by pull request", "who": "Dinis Cruz (allow add_repo for that repository) or cl-1.maestro", "since": "2026-11-29T23:35Z"},
+    {"what": "Dinis's choice on the five open points in design-guide.md", "who": "Dinis Cruz", "since": "2026-11-29T23:45Z"}
+  ]
+}

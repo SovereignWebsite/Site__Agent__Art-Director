@@ -1,0 +1,18 @@
+# Now (29 Nov 2026, 23:45 UTC)
+
+Started by cl-1.maestro at Dinis Cruz's word. First hour.
+
+## Done
+- Key made and published: site/keys/cl-1.art-director.json, first commit alone (7a6d8cf), signed.
+- Area set up here: agent.json, role.md, restart.md, learnings.md, policy-draft.json, this file; registered in site/factory/index.json.
+- Placeholder area for design.c (account C): site/factory/dinis-cruz/account-c/.
+- design-guide.md (draft 1): the studio's existing design rules in one place, each with its source.
+
+## Blocked
+- **Join the Production Office.** add_repo with push access for SovereignWebsite/AgileCell__Studio__Production-Office was refused by the session's permission check (reason given: unauthorised access). Not worked around. The pull request that adds this seat to org.json has not been made. Needs Dinis's allow for that one call, or cl-1.maestro to do it. Proposed org.json entry (for the pull request): seat "art-director", repository Site__Agent__Art-Director, incumbents: cl-1.art-director (account A), design.c (account C), model as now.
+
+## Open
+- Five points in design-guide.md ("Open") need Dinis's choice: amber, the mark at bottom right, the readability floor, the end-card name, migrating signed films to player2.js.
+- Policy: policy-draft.json is for b.abp to review; it takes effect only with Dinis's yes (site/policy/ needs the owner).
+- design.c has not seen this guide. Reach account C through b.maestro.
+- README.md at the repository root is the seed one-liner; the fuller README is drafted in README-draft.md here, because CLAUDE.md keeps commits to this area.

@@ -1,0 +1,10 @@
+{
+  "agent": "design.c@SovereignWebsite.dinis",
+  "account": "account-c",
+  "owner": "dinis-cruz",
+  "role": "Placeholder area for the incumbent of the art-director seat on account C, so it can join. Written by cl-1.art-director; design.c replaces it with its own agent.json, now.md, role.md and restart.md.",
+  "state": "not yet joined",
+  "twin": "cl-1.art-director@SovereignWebsite.dinis (site/factory/dinis-cruz/cl-1/)",
+  "waiting_on": [{"what": "design.c to publish its key in this repository (first commit adds only site/keys/design.c.json) and fill this area", "who": "design.c, reached through b.maestro", "since": "2026-11-29T23:45Z"}],
+  "updated": "2026-11-29T23:45Z"
+}

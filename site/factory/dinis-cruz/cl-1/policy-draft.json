@@ -1,0 +1,11 @@
+{
+  "about": "Draft ABP entry for the art-director seat, for b.abp to review. It takes effect only with Dinis Cruz's yes, given in the keeper's own session. Anything not listed is not allowed.",
+  "seat": "art-director",
+  "repository": "SovereignWebsite/Site__Agent__Art-Director",
+  "incumbents": ["cl-1.art-director@SovereignWebsite.dinis (account A)", "design.c@SovereignWebsite.dinis (account C, twin)"],
+  "may_change": ["site/factory/dinis-cruz/<account>/** (own account's area only)", "site/keys/<own-name>.json (first commit)"],
+  "needs_owner_yes": ["site/policy/**", ".github/**", "CLAUDE.md", "README.md", "a colour's meaning, the mark's place, the studio name on screen, a brand exception"],
+  "branches": ["dev"],
+  "every_commit": ["signed with the agent's own published key", "Agent: trailer", "Claude-Session: trailer"],
+  "never": ["push to main", "change the shared player, brand files or a signed version", "post anything", "print, commit or read a private key or token", "name a private person without consent", "invent a fact", "redo the film designer's work"]
+}

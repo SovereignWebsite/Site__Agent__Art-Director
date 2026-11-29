@@ -1,5 +1,23 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "github.com/SovereignWebsite/Site__Agent__Art-Director",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-1",
+          "agent": "cl-1.art-director@SovereignWebsite.dinis",
+          "agent_json": "/factory/dinis-cruz/cl-1/agent.json"
+        },
+        {
+          "account": "account-c",
+          "agent": "design.c@SovereignWebsite.dinis",
+          "agent_json": "/factory/dinis-cruz/account-c/agent.json",
+          "note": "placeholder, not yet joined"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-11-29T23:45Z"
 }
