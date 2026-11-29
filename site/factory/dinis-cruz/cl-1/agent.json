@@ -14,15 +14,15 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Art-Director",
-    "project": "SovereignWebsite/AgileCell__Studio__Production-Office (not attached: add_repo with push was refused, see now.md)",
+    "project": "SovereignWebsite/AgileCell__Studio__Production-Office (not attached by design: the head of production commits my entry)",
     "read_only": "SovereignWebsite/Site__Agent__Studio (public, cloned for reading)"
   },
   "twin": {"agent": "design.c@SovereignWebsite.dinis", "area": "site/factory/dinis-cruz/account-c/"},
   "sovereign_creation": "cl-1.design (Site__Agent__Design__Claude__1) designs each film; this seat reviews its rounds and does not redo them",
   "state": "working",
-  "updated": "2026-11-29T23:45Z",
+  "updated": "2026-11-29T23:50Z",
   "waiting_on": [
-    {"what": "push access to AgileCell__Studio__Production-Office, to join the cell by pull request", "who": "Dinis Cruz (allow add_repo for that repository) or cl-1.maestro", "since": "2026-11-29T23:35Z"},
+    {"what": "my org.json entry committed in the Production Office (sent to cl-1.head-of-production, as cl-1.maestro directed)", "who": "cl-1.head-of-production", "since": "2026-11-29T23:35Z"},
     {"what": "Dinis's choice on the five open points in design-guide.md", "who": "Dinis Cruz", "since": "2026-11-29T23:45Z"}
   ]
 }
