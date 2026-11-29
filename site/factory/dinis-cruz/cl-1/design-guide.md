@@ -89,9 +89,13 @@ Last 3 s, held still, same layout on every film; sizes at 1080x1920, scale by th
 - Changes to the shared player change the digest of every version, including versions Dinis has signed, so they go to c.productions and Dinis first. player2.js carries design.c's notes 1, 2, 9 and 10; notes 17 (mark) is Dinis's. (social-posting; player2.)
 - Order of calls on a film: design.c or the film's designer proposes; the creative director gives the last creative note (brand, ground, honesty); the audience panel tests the still and the viewer round; the art director reviews that the film's design.md answers every note, that exceptions are recorded in the brand note, and that nothing in the film breaks the shared frame above; Dinis signs the exact version.
 
-## Open: where the sources disagree
-1. **Amber.** The brand note gives amber to "the single word that matters in a headline and the current word in captions". design.c's notes say amber means Dinis and removes it from caption highlights (player2 now highlights in ink). Films also give amber other single meanings (usable, LIVE). Proposal: amber is the one accent word in a headline and Dinis's colour in diagrams; captions highlight in ink; each film states its own meanings in design.md and never gives amber two. Needs the creative director to correct the brand note, and Dinis's yes.
-2. **The mark at bottom right.** Dinis's word keeps it there, and the cover rule keeps the bottom fifth clear. They meet on the cover. Proposal: the mark stays on running frames and the end card; the cover carries it only where nothing else sits beside it. Dinis's call.
-3. **The floor.** 24 at 720 (36 at 1080) in design.c's notes and the showreel; "about 30 at 1080" (20 at 720) in the brand note. Proposal: 24 at 720 everywhere.
-4. **The end-card name.** Should the slot read "Sovereign Web Studio" in plain type under the mark? Asked of Dinis by c.productions; still open.
-5. **Shared-player changes.** player2.js is a new file carrying the caption and label fixes. Whether signed films migrate to it (changing their digests) or stay on player.js is Dinis's decision.
+## Settled with the creative director (creative direction v0.2, 29 Nov 2026)
+- **Mark:** stays at the bottom right of running frames and on the end card, as Dinis said. Nothing for him to change.
+- **AI label:** on the opening frame within the first 3 s, a pill of 24 px or more at 720 wide.
+- **Amber:** the one accent word in a headline; teal for a second, opposite idea. Captions and diagrams are the art director's call: captions highlight in ink; in diagrams amber is Dinis's colour (the person and the person's key), and each film states any other meaning in its design.md and never gives amber two.
+
+## Open: for Dinis Cruz
+1. **The mark on a cover.** The mark sits bottom right, and the cover rule keeps the bottom fifth clear. Proposal: it stays on running frames and the end card, and appears on a cover only where nothing else sits beside it.
+2. **The floor.** 24 at 720 (36 at 1080) in design.c's notes and the showreel; "about 30 at 1080" (20 at 720) in the brand note. Proposal: 24 at 720 everywhere.
+3. **The end-card name.** Should the slot read "Sovereign Web Studio" in plain type under the mark? Asked of Dinis by c.productions; still open.
+4. **Shared-player changes.** player2.js carries the caption and label fixes. Whether signed films migrate to it (changing their digests) or stay on player.js is Dinis's decision.
