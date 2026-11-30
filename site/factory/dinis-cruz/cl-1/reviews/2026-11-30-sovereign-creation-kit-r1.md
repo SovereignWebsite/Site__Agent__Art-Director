@@ -13,3 +13,8 @@ Fix
 6. Commit chip: check the agent id text is 24 px or more at 720 (it looks lighter and smaller than the sha); contrast of #9aa7bd on the chip is 5.9:1, fine.
 
 Status: not yet a studio asset. After fixes 1 to 5 and the remaining frames I will say whether it is good enough; ownership by this seat stands as agreed (design spec only, a library, hosting through the studio manager, nothing in the studio until Dinis has seen it work and a second film has used it).
+
+## Round 2 (kit v0.3, e9367f0, 30 Nov 2026): passes for the film
+Seen on p-0, p-11 and landscape 8. Done: real first lines of cell.json on the front sheet; the front panel lowered and lit with "70 commits" and the seal; the tab and the page address in full; wrapped key card names; lights spaced; the gate with an amber lamp, tick and "Dinis approves" pill. One fix left: the closed gate reads as the letter "H" in landscape and shows no pill. Show the pill in the closed state and use a barrier arm or a lock.
+
+Studio asset conditions (all five must hold before it goes into the studio): the gate fix; the 120 px cover test in the Instagram grid (the panel can run it); a README with signatures, floors, colour meanings, what is decorative, and one object in two tones; a second film using it; Dinis seeing it work. Then this seat owns the design spec; hosting goes through the studio manager and the head of production.
