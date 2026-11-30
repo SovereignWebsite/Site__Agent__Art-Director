@@ -89,7 +89,7 @@ Last 3 s, held still, same layout on every film; sizes at 1080x1920, scale by th
 - Changes to the shared player change the digest of every version, including versions Dinis has signed, so they go to c.productions and Dinis first. player2.js carries design.c's notes 1, 2, 9 and 10; notes 17 (mark) is Dinis's. (social-posting; player2.)
 - Order of calls on a film: design.c or the film's designer proposes; the creative director gives the last creative note (brand, ground, honesty); the audience panel tests the still and the viewer round; the art director reviews that the film's design.md answers every note, that exceptions are recorded in the brand note, and that nothing in the film breaks the shared frame above; Dinis signs the exact version.
 
-## Settled with the creative director (creative direction v0.2, 29 Nov 2026)
+## Settled with the creative director (creative direction v0.2, 29 Nov 2026; binding on every film from Dinis's yes, 30 Nov 00:15 UTC, recorded in Site__Agent__Creative-Director ad3e453)
 - **Mark:** stays at the bottom right of running frames and on the end card, as Dinis said. Nothing for him to change.
 - **AI label:** on the opening frame within the first 3 s, a pill of 24 px or more at 720 wide.
 - **Amber:** the one accent word in a headline; teal for a second, opposite idea. Captions and diagrams are the art director's call: captions highlight in ink; in diagrams amber is Dinis's colour (the person and the person's key), and each film states any other meaning in its design.md and never gives amber two.
@@ -99,3 +99,6 @@ Last 3 s, held still, same layout on every film; sizes at 1080x1920, scale by th
 2. **The floor.** 24 at 720 (36 at 1080) in design.c's notes and the showreel; "about 30 at 1080" (20 at 720) in the brand note. Proposal: 24 at 720 everywhere.
 3. **The end-card name.** Should the slot read "Sovereign Web Studio" in plain type under the mark? Asked of Dinis by c.productions; still open.
 4. **Shared-player changes.** player2.js carries the caption and label fixes. Whether signed films migrate to it (changing their digests) or stay on player.js is Dinis's decision.
+
+## Palette on navy (calculated 30 Nov 2026, contrast on #0f1e3d)
+White 16.5, mint #86c9a6 8.6 (real and signed), amber #ffc857 10.7 (headline accent, Dinis in diagrams), coral #f08a75 6.8 (warning, with a cross or bar), secondary #9aa7bd 6.8. Agent-light candidates: sky #8fb8ff 8.2, lilac #b9a7ff 7.9, rose #f2a0c0 8.3, sand #d9c7a0 9.9. Panel #16294d is told from the ground by a 1 px #3a4a6b outline (decorative). Teal #5fd0c5 (8.9) stays reserved for a second, opposite idea. No film uses another company's design system or its colour tokens.

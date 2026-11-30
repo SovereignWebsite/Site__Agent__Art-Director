@@ -20,8 +20,9 @@
   "twin": {"agent": "design.c@SovereignWebsite.dinis", "area": "site/factory/dinis-cruz/account-c/"},
   "sovereign_creation": "cl-1.design (Site__Agent__Design__Claude__1) designs each film; this seat reviews its rounds and does not redo them",
   "state": "working",
-  "updated": "2026-11-29T23:55Z",
+  "updated": "2026-11-30T00:25Z",
   "waiting_on": [
+    {"what": "cl-1.design's revised film/design.md on the navy, mint and amber palette", "who": "cl-1.design", "since": "2026-11-30T00:25Z"},
     {"what": "my org.json entry committed in the Production Office (sent to cl-1.head-of-production, as cl-1.maestro directed)", "who": "cl-1.head-of-production", "since": "2026-11-29T23:35Z"},
     {"what": "Dinis's choice on the four open points in design-guide.md", "who": "Dinis Cruz", "since": "2026-11-29T23:45Z"}
   ]
