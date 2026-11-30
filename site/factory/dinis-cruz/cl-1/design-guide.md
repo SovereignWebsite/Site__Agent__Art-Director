@@ -94,6 +94,8 @@ Last 3 s, held still, same layout on every film; sizes at 1080x1920, scale by th
 - **AI label:** on the opening frame within the first 3 s, a pill of 24 px or more at 720 wide.
 - **Amber:** the one accent word in a headline; teal for a second, opposite idea. Captions and diagrams are the art director's call: captions highlight in ink; in diagrams amber is Dinis's colour (the person and the person's key), and each film states any other meaning in its design.md and never gives amber two.
 
+**Scope (Dinis, 30 Nov 00:16 UTC, recorded in Site__Agent__Creative-Director 1df8b4f):** "we don't need to change the videos already published." The studio frame and palette bind films not yet published and their unpublished versions. Published films keep their colours, covers and marks; no re-colouring or re-covering is planned.
+
 ## Open: for Dinis Cruz
 1. **The mark on a cover.** The mark sits bottom right, and the cover rule keeps the bottom fifth clear. Proposal: it stays on running frames and the end card, and appears on a cover only where nothing else sits beside it.
 2. **The floor.** 24 at 720 (36 at 1080) in design.c's notes and the showreel; "about 30 at 1080" (20 at 720) in the brand note. Proposal: 24 at 720 everywhere.
