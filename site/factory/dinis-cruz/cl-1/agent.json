@@ -26,7 +26,7 @@
   },
   "sovereign_creation": "cl-1.design (Site__Agent__Design__Claude__1) designs each film; this seat reviews its rounds and does not redo them",
   "state": "working",
-  "updated": "2026-11-30T00:55Z",
+  "updated": "2026-11-30T01:10Z",
   "waiting_on": [
     {
       "what": "cl-1.design's revised film/design.md on the navy, mint and amber palette",
@@ -42,6 +42,11 @@
       "what": "Dinis's choice on the four open points in design-guide.md",
       "who": "Dinis Cruz",
       "since": "2026-11-29T23:45Z"
+    },
+    {
+      "what": "cl-1.design to record the end-card exception in film/design.md and measure the on-card source line and safe area",
+      "who": "cl-1.design, through the film lead",
+      "since": "2026-11-30T01:10Z"
     }
   ]
 }

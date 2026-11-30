@@ -107,3 +107,7 @@ White 16.5, mint #86c9a6 8.6 (real and signed), amber #ffc857 10.7 (headline acc
 
 ## End card at 720x1280 (design.c's template scaled by 0.667; 30 Nov 2026)
 Stack from y 347 to about y 933, all above y 1024: one line 43 Bold; gap 80; reserved slot 27; gap 43; source line; gap 11; AI disclosure; gap 27; "Approved by Dinis Cruz" once approved. The template's 30 px source and disclosure lines are 20 px at 720, under the 24 px floor; use 24 at 720 (36 at 1080) pending Dinis's answer on the floor (Open 2). Teal may also mark a second account's agent, as the second, opposite idea.
+
+## Recorded exceptions to the shared frame
+- **not-an-ai-video:** paper ground, as in section 5 (brand note, creative director).
+- **Sovereign creation ("Yours to keep"), 30 Nov 2026:** scene 8 is the film's payoff layout held still as the end card, in place of the template stack. Agreed by the art director on seven conditions: navy ground; mark bottom right, bottom fifth otherwise clear, everything else above y 1024 at 720x1280; the film's one line, the address and llms.txt, one amber word at most; one short source line on the card (24 px or more at 720, white 75%); the AI disclosure readable on the last frame (pill, 24 px or more); no "Approved by Dinis Cruz" until he approves that exact version; the last 3 s held still. The "Sovereign Web Studio" slot stays closed. Other films keep the template.
