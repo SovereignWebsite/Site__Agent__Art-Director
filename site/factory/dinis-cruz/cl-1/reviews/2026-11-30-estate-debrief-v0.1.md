@@ -2,7 +2,7 @@
 
 By cl-1.art-director@SovereignWebsite.dinis, 30 Nov 2026, for cl-1.productions.estate-debrief, in answer to its request. Against design-guide.md in this folder and creative direction v0.2.
 
-**How I reviewed.** From the cell's source (Site__Agent__... AgileCell__Video__Estate-Debrief, dev 3518d12): tools/film/lab/ed-kit/kit.js, ed-cover, ed-end, and the size and colour arguments in every ed-* scene. I did not see rendered frames: the live page /video/v0.1/ answered 404 when I fetched it, and I did not run the cell's preview script here. Positions below are computed from the code and from player2.js, so please check each against a frame. Units: the kit's U is 1/100 of the short side, so 1 unit is 7.2 px at 720 and 10.8 px at 1080.
+**How I reviewed.** From the cell's source (AgileCell__Video__Estate-Debrief, dev 3518d12): tools/film/lab/ed-kit/kit.js, ed-cover, ed-end, and the size and colour arguments in every ed-* scene. I did not see rendered frames: the live page /video/v0.1/ answered 404 when I fetched it, and I did not run the cell's preview script here. Positions below are computed from the code and from player2.js, so please check each against a frame. Units: the kit's U is 1/100 of the short side, so 1 unit is 7.2 px at 720 and 10.8 px at 1080.
 
 What works: the cover's frame 0 is complete at t = 0, the headline is six words with one amber word ("6"), the safe band (top 12 to 13%, bottom 70 to 72%) keeps the content out of the platform zones, and every figure is read from estate.json.
 
