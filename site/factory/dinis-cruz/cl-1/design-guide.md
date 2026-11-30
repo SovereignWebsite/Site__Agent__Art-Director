@@ -104,3 +104,6 @@ Last 3 s, held still, same layout on every film; sizes at 1080x1920, scale by th
 
 ## Palette on navy (calculated 30 Nov 2026, contrast on #0f1e3d)
 White 16.5, mint #86c9a6 8.6 (real and signed), amber #ffc857 10.7 (headline accent, Dinis in diagrams), coral #f08a75 6.8 (warning, with a cross or bar), secondary #9aa7bd 6.8. Agent-light candidates: sky #8fb8ff 8.2, lilac #b9a7ff 7.9, rose #f2a0c0 8.3, sand #d9c7a0 9.9. Panel #16294d is told from the ground by a 1 px #3a4a6b outline (decorative). Teal #5fd0c5 (8.9) stays reserved for a second, opposite idea. No film uses another company's design system or its colour tokens.
+
+## End card at 720x1280 (design.c's template scaled by 0.667; 30 Nov 2026)
+Stack from y 347 to about y 933, all above y 1024: one line 43 Bold; gap 80; reserved slot 27; gap 43; source line; gap 11; AI disclosure; gap 27; "Approved by Dinis Cruz" once approved. The template's 30 px source and disclosure lines are 20 px at 720, under the 24 px floor; use 24 at 720 (36 at 1080) pending Dinis's answer on the floor (Open 2). Teal may also mark a second account's agent, as the second, opposite idea.
